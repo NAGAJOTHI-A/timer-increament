@@ -1,0 +1,12 @@
+.smallbox{
+    border: red 1px solid;
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+    padding: 8px;
+    border: none;
+}
+.smallbox span{
+    font-size: 14px;
+    font-weight: bold;
+}
